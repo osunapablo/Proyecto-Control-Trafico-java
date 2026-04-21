@@ -1,0 +1,17 @@
+package simulator.model;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class MoveAllStrategy implements DequeuingStrategy {
+
+	@Override
+	public List<Vehicle> dequeue(List<Vehicle> q) {
+		List<Vehicle> l = new ArrayList<Vehicle>();
+		for (Vehicle v : q) {
+			l.add(v);
+		}
+		return l;
+	}
+
+}
